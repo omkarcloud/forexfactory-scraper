@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<flex><![CDATA[		<div class="flexBox forum" id="flexBox_flex_forum_forumsLeft1" data-more="2" data-initcallback="forum" data-visiblejs="[]" data-disablejs="{'sort.latestreplies':[['format.posts']],'sort.mostreplied':[['format.posts']],'sort.mostviewed':[['format.posts']],'sort.hottest':[['format.posts']],'sort.latestliked':[['format.threads','format.large','format.headline']],'sort.mostliked':[['format.threads','format.large','format.headline']],'period.last12h':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last24h':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last3d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last7d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last30d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']]}" data-isdefault="">
+			<form action="flex.php" method="post" onsubmit="return Flex.prepareSubmit(this);" data-submit="options">
+                <input type="hidden" name="_csrf" value="4101f6d067de315ecd96de6a229ae299">
+				<input type="hidden" name="do" value="saveoptions">
+				<input type="hidden" name="setdefault" value="no">
+				<input type="hidden" name="ignoreinput" value="no">
+				<input type="hidden" name="flex[Forum_forumsLeft1][idSuffix]" value="">
+				<input type="hidden" name="flex[Forum_forumsLeft1][_flexForm_]" value="flexForm">
+				<input type="hidden" name="flex[Forum_forumsLeft1][modelData]" value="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">
+                <div class="head">
+	<ul>
+					<li class="left"><h2><a class="highlight light options flexTitle"><span> Forums / Hot Threads</span></a></h2></li>
+				<li class="loader"></li>
+				
+	</ul>
+</div>
+
+                	<div class="options">
+		<div>
+			<div class="overlay overlay--options forum__flexoptions shell flexoptions">
+				<div class="overlay__title">
+					<span class="overlay__icon overlay__icon--options overlay__icon--forumoptions"></span>Forum Block Settings
+				</div>
+				<div class="overlay__content">
+					<div class="flexcontrols">
+	<div class="flexcontrols__row">
+		<div class="flexcontrols__cell flexcontrols__cell--forum">
+            	<p class="flexcontrols__title">Show Forum</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="all" id="flex[Forum_forumsLeft1][forum]_all" name="flex[Forum_forumsLeft1][forum]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_all">All Forums</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="137" id="flex[Forum_forumsLeft1][forum]_137" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_137">Interactive Trading</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="71" id="flex[Forum_forumsLeft1][forum]_71" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_71">Trading Systems</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="11" id="flex[Forum_forumsLeft1][forum]_11" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_11">Trading Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="69" id="flex[Forum_forumsLeft1][forum]_69" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_69">Platform Tech</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="74" id="flex[Forum_forumsLeft1][forum]_74" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span class="disabled">
+            				<label for="flex[Forum_forumsLeft1][forum]_74">Broker Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="206" id="flex[Forum_forumsLeft1][forum]_206" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span class="disabled">
+            				<label for="flex[Forum_forumsLeft1][forum]_206">Prop Firm Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="49" id="flex[Forum_forumsLeft1][forum]_49" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span class="disabled">
+            				<label for="flex[Forum_forumsLeft1][forum]_49">Trading Journals</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="56" id="flex[Forum_forumsLeft1][forum]_56" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span class="disabled">
+            				<label for="flex[Forum_forumsLeft1][forum]_56">Rookie Talk</label>
+					</span>
+	</div>
+</li>
+
+	</ul>
+</div>
+
+			<div class="alert excludedforums ">
+				<div class="alert__title title">
+					Grayed forums not included when sorted by <span class="nowrap">'<span class="excludedforums__sortname">Hot</span>.'</span>
+				</div>
+			</div>
+		</div>
+		<div class="flexcontrols__cell flexcontrols__cell--container">
+			<div class="flexcontrols__row">
+				<div class="flexcontrols__cell flexcontrols__cell--format">	<p class="flexcontrols__title">Display Format</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="threads" id="flex[Forum_forumsLeft1][format]_threads" name="flex[Forum_forumsLeft1][format]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][format]_threads">Threads</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="posts" id="flex[Forum_forumsLeft1][format]_posts" name="flex[Forum_forumsLeft1][format]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][format]_posts">Replies</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+ </div>
+				<div class="flexcontrols__cell flexcontrols__cell--sort">	<div class="flexcontrols__select">
+		<p class="flexcontrols__title"><label for="select_Forum_forumsLeft1items">Display Items</label></p>
+		<select id="select_Forum_forumsLeft1items" name="flex[Forum_forumsLeft1][items]" class="button"><option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5" selected="selected" data-isdefault="true">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+<option value="13">13</option>
+<option value="14">14</option>
+<option value="15">15</option>
+<option value="16">16</option>
+<option value="17">17</option>
+<option value="18">18</option>
+<option value="19">19</option>
+<option value="20">20</option>
+</select>
+	</div>
+</div>
+			</div>
+			<div class="flexcontrols__row">
+				<div class="flexcontrols__cell flexcontrols__cell--items">	<p class="flexcontrols__title">Sort By</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio flexcontrols__list--hidedisabled">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latest" id="flex[Forum_forumsLeft1][sort]_latest" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latest">Latest</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="hottest" id="flex[Forum_forumsLeft1][sort]_hottest" name="flex[Forum_forumsLeft1][sort]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_hottest">Hot</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latestreplies" id="flex[Forum_forumsLeft1][sort]_latestreplies" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latestreplies">Last Replied</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostreplied" id="flex[Forum_forumsLeft1][sort]_mostreplied" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostreplied">Most Replied</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostviewed" id="flex[Forum_forumsLeft1][sort]_mostviewed" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostviewed">Most Viewed</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latestliked" id="flex[Forum_forumsLeft1][sort]_latestliked" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latestliked">Latest Liked</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostliked" id="flex[Forum_forumsLeft1][sort]_mostliked" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostliked">Best Liked</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+</div>
+				<div class="flexcontrols__cell flexcontrols__cell--period">	<p class="flexcontrols__title">Sort Period</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last12h" id="flex[Forum_forumsLeft1][period]_last12h" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last12h">Last 12 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last24h" id="flex[Forum_forumsLeft1][period]_last24h" name="flex[Forum_forumsLeft1][period]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last24h">Last 24 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last3d" id="flex[Forum_forumsLeft1][period]_last3d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last3d">Last 48 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last7d" id="flex[Forum_forumsLeft1][period]_last7d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last7d">Last 7 Days</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last30d" id="flex[Forum_forumsLeft1][period]_last30d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last30d">Last 30 Days</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+					<div class="overlay__pad overlay__pad--notdefault"></div>
+				</div>
+				<table class="overlay__controls overlay__controls--notdefault">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__error overlay__error--options overlay__button overlay__button--disabled flexOptionsError" data-touchable></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexOptionsSubmit" name="flexSettings" value="Apply Settings" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelOptions" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"><a href="javascript:void(0);" class="overlay__button flexDefaultOptions" data-touchable=""><span>Default Settings</span></a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div>
+			<div class="overlay overlay--filters forum__flexfilters shell flexfilters">
+				<div class="overlay__title">
+					<span class="overlay__title-icon"><svg class="svg svg--misc-funnel" width="10" height="9"><use href="resources/svg/icons.svg?4505d42e#misc-funnel"/></svg></span>Forum Block Filter
+				</div>
+				<div class="overlay__content">
+                    
+					<div class="overlay__pad "></div>
+				</div>
+				<table class="overlay__controls ">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__message overlay__message--invisible">Saving&hellip;</td>
+							<td class="overlay__error overlay__error--filter overlay__button overlay__button--disabled flexFilterError"></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexFilterSubmit" name="flexFilters" value="Apply Filter" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelFilters" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+			</form>
+            <ul class="body flexposts">
+	<li class="flexposts__item flexposts__thread  " id="thread1436710">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1436710-waves-rsi-720100-13-years-of-chart"
+															title="Started by oskix:&#10;Hi everyone, I've been looking at charts since 2013. I started with binary options (I learned the hard way how that ends), moved on to ..."
+								>
+				Waves + RSI 7/20/100: 13 years of chart reading in one method
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1436710-waves-rsi-720100-13-years-of-chart?goto=lastpost&amp;userid=1610495" title="oskix's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1610495_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Low Impact Member (top 9%)" class="mirs__icon mirs__icon--low"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">19 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021639#post16021639"
+														class="darklink"
+					>
+						oskix replied 2 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="Hi, thanks for posting! At the point where you entered, I'm usually already taking profit, because after such a big move the market drops. ..."></span></a>
+				<span class="flexposts__caption-preview">
+					Hi, thanks for posting! At the point where you entered, I'm usually already taking profit, ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1438746">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1438746-velox-scalper-ea-trustworthy-and-reliable"
+															title="Started by alidrus83:&#10;hye guys Have you ever heard about The Velox scalper EA? It was boomed nowadays. I just wanna know probably someone in this forum have ..."
+								>
+				VELOX Scalper EA - Trustworthy and Reliable?
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-not-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--no-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1438746-velox-scalper-ea-trustworthy-and-reliable?goto=lastpost&amp;userid=827412" title="alidrus83's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">0 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021543#post16021543"
+														class="darklink"
+					>
+						alidrus83 started 3 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="hye guys Have you ever heard about The Velox scalper EA? It was boomed nowadays. I just wanna know probably someone in this forum have ..."></span></a>
+				<span class="flexposts__caption-preview">
+					hye guys Have you ever heard about The Velox scalper EA? It was boomed nowadays. I just wanna ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1409404">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1409404-professional-quality-ai-generated-ea-everyone-can-make"
+															title="Started by masantok:&#10;Hello all, just playing around with an AI coding agent to generate MetaTrader4 Expert Advisor. I use multiple AI coding agents with the ..."
+								>
+				Professional quality AI-generated EA - everyone can make it
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-not-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--no-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1409404-professional-quality-ai-generated-ea-everyone-can-make?goto=lastpost&amp;userid=1456955" title="masantok's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1409404-professional-quality-ai-generated-ea-everyone-can-make?goto=lastpost&amp;userid=67244" title="emmzett's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar67244_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1409404-professional-quality-ai-generated-ea-everyone-can-make?goto=lastpost&amp;userid=1528098" title="Darwati's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1528098_3.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/69-platform-tech">Platform Tech</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">12 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021504#post16021504"
+														class="darklink"
+					>
+						sakaida1125 replied 5 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="using ai to crank out a first compiling prototype is definitely way faster, especially once u lay out the dashboard, retry logic, and ..."></span></a>
+				<span class="flexposts__caption-preview">
+					using ai to crank out a first compiling prototype is definitely way faster, especially once u ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1407142">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1407142-the-grail-of-the-knights-of-the-round"
+															title="Started by 255k:&#10;The truth is that The broker trades on the spread It is in their interest for you to get rich... And to open 100 orders at a time every ..."
+								>
+				The Grail of the Knights of the Round Table
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1407142-the-grail-of-the-knights-of-the-round?goto=lastpost&amp;userid=2074491" title="255k's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2074491_3.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">519 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021315#post16021315"
+														class="darklink"
+					>
+						255k replied 9 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="mechanism of a UFO (my) Two linear magnetostrictive vibrations, oriented at a 90-degree angle with a 1/4-cycle phase lag, generate a ..."></span></a>
+				<span class="flexposts__caption-preview">
+					mechanism of a UFO (my) Two linear magnetostrictive vibrations, oriented at a 90-degree angle ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1358113">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1358113-wm4x-tools-dashboards-and-other-useful-programs"
+															title="Started by WM4X:&#10;Important notes (applicable to all of these programs): *** FREE to use. No limitation, no expiry date. *** All my programs are created by ..."
+								>
+				WM4X tools (dashboards and other useful programs)
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1358113-wm4x-tools-dashboards-and-other-useful-programs?goto=lastpost&amp;userid=2127953" title="WM4X's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2127953_10.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/69-platform-tech">Platform Tech</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">302 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16020612#post16020612"
+														class="darklink"
+					>
+						WM4X replied 18 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="EA finally reached the predetermined target level and automatically closed the trades. The final result was approximately 11500 pips (720 ..."></span></a>
+				<span class="flexposts__caption-preview">
+					EA finally reached the predetermined target level and automatically closed the trades. The ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1371538">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1371538-rsi-trading-nasdaq"
+															title="Started by Macd-rsi:&#10;for mt5 traders: {file}and for mt4 users: (identical) {file} {image}copy the content of this *txt file to muchoswky_color_mode * csv file ..."
+								>
+				RSI-Trading (Nasdaq)
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1371538-rsi-trading-nasdaq?goto=lastpost&amp;userid=860824" title="Macd-rsi's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar860824_15.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">3,636 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021718#post16021718"
+														class="darklink"
+					>
+						Macd-rsi replied 34 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="Houthis have been fucked {url}"></span></a>
+				<span class="flexposts__caption-preview">
+					Houthis have been fucked {url}				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread669343">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/669343-ichimoku-and-price-action"
+															title="Started by Tyross:&#10;Hi guys :blush: EDIT february 2026 : It&#8217;s been almost 9 years since this thread was created. Over those years, I&#8217;ve gradually moved toward ..."
+								>
+				Ichimoku and price action
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/669343-ichimoku-and-price-action?goto=lastpost&amp;userid=524651" title="Tyross's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar524651_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">536 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021527#post16021527"
+														class="darklink"
+					>
+						Jumbopip replied 4 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title=" Thank you very much, Ronin. Your contributions are very useful to us all, just as Tyross mentioned. I truly appreciate it."></span></a>
+				<span class="flexposts__caption-preview">
+					Thank you very much, Ronin. Your contributions are very useful to us all, just as Tyross ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1309860">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1309860-eurusd-gold"
+															title="Started by PatienceFx:&#10;both pairs are interlinked with each other and both depend on USD for direction and momentum. without momentum in a trade we cannot collect ..."
+								>
+				EURUSD &amp; GOLD
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1309860-eurusd-gold?goto=lastpost&amp;userid=340842" title="PatienceFx's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar340842_7.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1309860-eurusd-gold?goto=lastpost&amp;userid=1898811" title="ngonlip's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1898811_4.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1309860-eurusd-gold?goto=lastpost&amp;userid=1583958" title="Gelubrin's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1583958_7.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">3,282 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021770#post16021770"
+														class="darklink"
+					>
+						Gelubrin replied &lt; 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="{image}"></span></a>
+				<span class="flexposts__caption-preview">
+					{image}				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1311538">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1311538-nova-volume-trading-system"
+															title="Started by xkwisit2001:&#10;PLEASE SEE UPDATE ON POST 1661 for this system or click here! I have also added the position size calculator I use on MT4 below. Note: ..."
+								>
+				Nova Volume Trading System
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1311538-nova-volume-trading-system?goto=lastpost&amp;userid=386308" title="xkwisit2001's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar386308_35.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1311538-nova-volume-trading-system?goto=lastpost&amp;userid=2419241" title="tradernoname's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2419241_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 5%)" class="mirs__icon mirs__icon--medium"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1311538-nova-volume-trading-system?goto=lastpost&amp;userid=601035" title="axecap's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar601035_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">3,497 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021678#post16021678"
+														class="darklink"
+					>
+						axecap replied 1 hr 29 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="waiting for m15 EMA flip. {image}"></span></a>
+				<span class="flexposts__caption-preview">
+					waiting for m15 EMA flip. {image}				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1292277">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1292277-nasdaq-simple-intraday-strategy"
+															title="Started by Fadhl:&#10;Hello Traders: I'm starting this thread to share my experience and learn from you. After few years trying many tools, strategies, ..."
+								>
+				Nasdaq-Simple Intraday Strategy
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1292277-nasdaq-simple-intraday-strategy?goto=lastpost&amp;userid=442917" title="Fadhl's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">6,003 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021756#post16021756"
+														class="darklink"
+					>
+						Fadhl replied 7 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="Good day! Thanksgiving...Hence price will consolidate until Tuesday. Here the consolidation area. You may sell the top and buy the low. ..."></span></a>
+				<span class="flexposts__caption-preview">
+					Good day! Thanksgiving...Hence price will consolidate until Tuesday. Here the consolidation ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread629608">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/629608-noise-free-system"
+															title="Started by mizi123:&#10;------- NEW RESTART ---------- Lets start to eleminate the noise from charts together with my system :wink:. RULES 1) When Hiken_Ashi ..."
+								>
+				Noise free system
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/629608-noise-free-system?goto=lastpost&amp;userid=398819" title="mizi123's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar398819_31.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">3,112 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021264#post16021264"
+														class="darklink"
+					>
+						mizi123 replied 10 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="It is what it is!"></span></a>
+				<span class="flexposts__caption-preview">
+					It is what it is!				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1361504">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1361504-signals-with-moving-averages"
+															title="Started by Bakker:&#10;Welcome to you all. This thread is only for civilized people. If anybody try to come here with negative intent will be blocked immediately; ..."
+								>
+				Signals with Moving Averages
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1361504-signals-with-moving-averages?goto=lastpost&amp;userid=184562" title="Bakker's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">16,047 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021769#post16021769"
+														class="darklink"
+					>
+						delakarokoe replied 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title=" Yes Mr. Bakker, I'm looking forward to seeing you next Monday after your live trading."></span></a>
+				<span class="flexposts__caption-preview">
+					 Yes Mr. Bakker, I'm looking forward to seeing you next Monday after your live trading.				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1371720">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1371720-no-attacks-just-gold-tradesanalysis"
+															title="Started by canyouu:&#10;I welcome everyone to this thread , Anyone is free to post his trades or analysis on gold, but we don't entertain any kind of attacks or ..."
+								>
+				No attacks just gold trades/analysis
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1371720-no-attacks-just-gold-tradesanalysis?goto=lastpost&amp;userid=2537541" title="Devihaan's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2537541_4.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1371720-no-attacks-just-gold-tradesanalysis?goto=lastpost&amp;userid=2509703" title="Amrb77's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2509703_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Low Impact Member (top 7%)" class="mirs__icon mirs__icon--low"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1371720-no-attacks-just-gold-tradesanalysis?goto=lastpost&amp;userid=2268053" title="canyouu's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/11-trading-discussion">Trading Discussion</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">12,438 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021600#post16021600"
+														class="darklink"
+					>
+						BandB-Squad replied 2 hr 39 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="Wait – No immediate entry My bias: Slightly bearish in the immediate term. Price is struggling below 3,584 resistance. Recent bullish ..."></span></a>
+				<span class="flexposts__caption-preview">
+					Wait – No immediate entry My bias: Slightly bearish in the immediate term. Price is struggling ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread849587">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/849587-trading-the-cable-swings-via-averages"
+															title="Started by Nala66:&#10;Intro. My name is Alan, been trading for donkeys years. Now specialise in trading Cable only via a very effective but simple method based ..."
+								>
+				Trading the Cable swings via averages
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/849587-trading-the-cable-swings-via-averages?goto=lastpost&amp;userid=453056" title="Nala66's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar453056_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">10,673 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021682#post16021682"
+														class="darklink"
+					>
+						Nala66 replied 1 hr 16 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="What can go wrong?:hot_face: Look at this 15 min chart and see I have a bullish HD entry. Then the darn thing rubs into a bearish div at ..."></span></a>
+				<span class="flexposts__caption-preview">
+					What can go wrong?<img data-emoji="hot_face" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f975.png?v=15.1"> Look at this 15 min chart and see I have a bullish HD entry. Then ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1190104">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1190104-m1-countertrend-scalping-strategy"
+															title="Started by Abade:&#10;You can find the full cpfleger's template and ruleset here: {url} Warning/Intro: This is a very aggresive/discretional strategy, so don't ..."
+								>
+				M1 Countertrend Scalping Strategy
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-not-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--no-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1190104-m1-countertrend-scalping-strategy?goto=lastpost&amp;userid=1616767" title="Mr-X's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1616767_1.gif" height="16" width="16"></span></a></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1190104-m1-countertrend-scalping-strategy?goto=lastpost&amp;userid=157194" title="xinitial's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar157194_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1190104-m1-countertrend-scalping-strategy?goto=lastpost&amp;userid=1561101" title="niks's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1561101_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">19,614 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021641#post16021641"
+														class="darklink"
+					>
+						wkmok replied 1 hr 57 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="M1 Gold"></span></a>
+				<span class="flexposts__caption-preview">
+					M1 Gold				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1279289">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1279289-only-eurusd"
+															title="Started by ahmerjamil:&#10;Hello Everybody, Welcome to &quot;Only EURUSD&quot; Only &quot;EURUSD&quot; posts are allowed here, No other pairs! Members must post ideas and charts only and ..."
+								>
+				Only EURUSD
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1279289-only-eurusd?goto=lastpost&amp;userid=176073" title="johncen's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar176073_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1279289-only-eurusd?goto=lastpost&amp;userid=472750" title="Js3mwtRc's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar472750_3.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1279289-only-eurusd?goto=lastpost&amp;userid=2504347" title="FirstWav3's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2504347_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="Low Impact Member (top 6%)" class="mirs__icon mirs__icon--low"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">22,403 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021747#post16021747"
+														class="darklink"
+					>
+						johncen replied 13 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="slow day so far~ bull retained 0960 though let see if we can push higher~ at least 1020-30 needed"></span></a>
+				<span class="flexposts__caption-preview">
+					slow day so far~ bull retained 0960 though let see if we can push higher~ at least 1020-30 ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread590623">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/590623-highest-open-lowest-open-trade"
+															title="Started by TooSlow:&#10;&#8220;Now, 2 patterns of market behavior happen on a regular basis: 1) the price breaks to new high's (or low's) 2) the price reverses from new ..."
+								>
+				Highest Open / Lowest Open Trade
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/590623-highest-open-lowest-open-trade?goto=lastpost&amp;userid=240135" title="TooSlow's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar240135_1.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/71-trading-systems">Trading Systems</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">21,695 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021493#post16021493"
+														class="darklink"
+					>
+						TooSlow replied 5 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="{image}"></span></a>
+				<span class="flexposts__caption-preview">
+					{image}				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1362090">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1362090-gold-with-no-drama"
+															title="Started by GoldGod:&#10;Gold With No Drama A calm space for GOLD discussion. Freedom to speak, share, and debate with respect and focus. Red Lines ..."
+								>
+				Gold with No Drama
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1362090-gold-with-no-drama?goto=lastpost&amp;userid=2644610" title="GoldCatcher's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/1362090-gold-with-no-drama?goto=lastpost&amp;userid=2153318" title="SibiSh's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2153318_5.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/1362090-gold-with-no-drama?goto=lastpost&amp;userid=2012074" title="Th3W1z4rd's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2012074_17.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">106,781 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021765#post16021765"
+														class="darklink"
+					>
+						TrenchBaby replied 2 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="Name a more iconic duo than Gold &amp; 3600"></span></a>
+				<span class="flexposts__caption-preview">
+					Name a more iconic duo than Gold &amp; 3600				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread930946">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/930946-aussi-my-thread-and-anything-i-want-to"
+															title="Started by Aussi:&#10;I am going to post some trading ideas with some bad stuff and good stuff The difference between a Professional and an Amateur is that a ..."
+								>
+				&quot;AUSSI&quot; my thread and anything I want to put here
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="3"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/930946-aussi-my-thread-and-anything-i-want-to?goto=lastpost&amp;userid=128895" title="digger1's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar128895_5.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div><div class="usernamedisplay smallmirs      usernamedisplay--no-mirs " data-index="1"><a href="https://www.forexfactory.com/thread/930946-aussi-my-thread-and-anything-i-want-to?goto=lastpost&amp;userid=880393" title="JakubBOT's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar880393_4.gif" height="16" width="16"></span></a></div><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="2"><a href="https://www.forexfactory.com/thread/930946-aussi-my-thread-and-anything-i-want-to?goto=lastpost&amp;userid=348539" title="Aussi's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar348539_7.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">84,258 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021606#post16021606"
+														class="darklink"
+					>
+						digger1 replied 2 hr 34 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="lol, before ole j checks his time piece and mad max s line slips out of sight , kid is bit partial to mad max , he started at the bottom in ..."></span></a>
+				<span class="flexposts__caption-preview">
+					lol, before ole j checks his time piece and mad max s line slips out of sight , kid is bit ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread1100220">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/1100220-gold"
+															title="Started by ChiForex:&#10;Hello folks, as there doesn't seem to be a Gold thread and some guys posting their views on currencies threads, decided to start this ..."
+								>
+				Gold
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/1100220-gold?goto=lastpost&amp;userid=752255" title="ChiForex's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar752255_3.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">97,855 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021597#post16021597"
+														class="darklink"
+					>
+						Roserotrade replied 2 hr 41 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="The technical picture for gold looks like this :"></span></a>
+				<span class="flexposts__caption-preview">
+					The technical picture for gold looks like this :				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread166758">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/166758-i-will-code-your-eas-and-indicators-for"
+															title="Started by Metatrader:&#10;Hey Guys, i want to learn and improve my MQL4 skills. I think the best way to do this is to practice. Unfortunately sometimes I don`t have ..."
+								>
+				I will code your EAs and Indicators for no charge
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/166758-i-will-code-your-eas-and-indicators-for?goto=lastpost&amp;userid=1429014" title="BestTraderEv's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1429014_2.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/69-platform-tech">Platform Tech</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">83,714 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021259#post16021259"
+														class="darklink"
+					>
+						jeanlouie replied 10 hr ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title=" and Circle_rays - mt5 - draggable circle with rays at every 1/4 of a quadrant, so 16 rays total"></span></a>
+				<span class="flexposts__caption-preview">
+					and Circle_rays - mt5 - draggable circle with rays at every 1/4 of a quadrant, so 16 rays total ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread699860">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/699860-eurusd-only"
+															title="Started by Ata-Turkoglu:&#10;Welcome to &quot;EURUSD only&quot; Every trader loves to post his/her ideas and interact with other traders during exciting, frustrating and most of ..."
+								>
+				EURUSD only
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/699860-eurusd-only?goto=lastpost&amp;userid=373397" title="Ata-Turkoglu's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar373397_6.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">233,680 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021736#post16021736"
+														class="darklink"
+					>
+						Leocollins replied 23 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title=" I love your confidence boss,you know when you understand how the market works, patience becomes easy...:smiley::smiley:..."></span></a>
+				<span class="flexposts__caption-preview">
+					I love your confidence boss,you know when you understand how the market works, patience ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread10378">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/10378-cable-update-gbpusd"
+															title="Started by Qu|cksilver:&#10;Hi, Does anyone agree cable may go up to 1.9050 area? or will continue bearish when the market open on monday?"
+								>
+				Cable Update (GBPUSD)
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/10378-cable-update-gbpusd?goto=lastpost&amp;userid=1034686" title="Abeylyn's Last Post" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1034686_8.gif" height="16" width="16"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 2%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">878,156 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021739#post16021739"
+														class="darklink"
+					>
+						Headland replied 22 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="G/M. Great recovery by the bulls y/day, post U.s data, resulted in a &gt; 30day adr inverted pinbar/hanging man type dly candle. So far today, ..."></span></a>
+				<span class="flexposts__caption-preview">
+					G/M. Great recovery by the bulls y/day, post U.s data, resulted in a &gt; 30day adr inverted ...				</span>
+
+			</span>
+		
+	</div>
+	</li><li class="flexposts__item flexposts__thread  " id="thread10372">
+	<div>
+		<span class="flexposts__title title inline">
+			<img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f">
+			<a
+											href="/thread/10372-eurusd"
+															title="Started by snprr:&#10;I'm short from 1.2176 sl: 1.2265. I took the position Friday morning around 8AM EST. I wanted to trail the stop, but fell asleep because of ..."
+								>
+				EURUSD
+			</a>
+		</span>
+
+		<span class="flexposts__caption"><span class="threadleads  threadleads--first-is-mirs" data-num-leads="1"><span class="threadleads__usernames"><div class="usernamedisplay smallmirs      usernamedisplay--has-mirs " data-index="0"><a href="https://www.forexfactory.com/thread/10372-eurusd?goto=lastpost&amp;userid=483609" title="F.g's Last Post" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></a><span class="mirs__container mirs_container"><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span></div></span><span class="threadleads__label">leads</span></span><span class="flexposts__seperator flexposts__seperator--large">|</span><span class="visible-dv visible-tv"><a href="/forum/137-interactive-trading">Interactive Trading</a><span class="flexposts__seperator flexposts__seperator--large">|</span></span><span class="flexposts__nowrap nowrap">1,228,999 replies</span></span>
+					<span class="flexposts__caption flexposts__caption--last flexposts__caption--fade">
+
+				<a
+															href="/thread/post/16021741#post16021741"
+														class="darklink"
+					>
+						F.g replied 18 min ago<span class="icon icon--green-go"></span><span class="flexposts__replylink-hover" title="{image} . . . . &#924;&#945;&#962; &#946;&#945;&#963;&#945;&#957;&#953;&#950;&#959;&#965;&#957; &#967;&#959;&#957;&#964;&#961;&#945; &#959;&#953; &#924;&#960;&#945;&#947;&#955;&#945;&#956;&#945;&#948;&#949;&#962; . . . . :sunny::stuck_out_tongue_winking_eye::sunny:"></span></a>
+				<span class="flexposts__caption-preview">
+					{image} . . . . &#924;&#945;&#962; &#946;&#945;&#963;&#945;&#957;&#953;&#950;&#959;&#965;&#957; &#967;&#959;&#957;&#964;&#961;&#945; &#959;&#953; &#924;&#960;&#945;&#947;&#955;&#945;&#956;&#945;&#948;&#949;&#962; . . . . ...				</span>
+
+			</span>
+		
+	</div>
+	</li>
+</ul>
+                        
+		</div>
+]]></flex>

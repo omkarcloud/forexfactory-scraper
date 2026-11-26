@@ -1,0 +1,1420 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<flex><![CDATA[		<div class="flexBox forum" id="flexBox_flex_forum_forumsLeft1" data-more="2" data-initcallback="forum" data-visiblejs="[]" data-disablejs="{'sort.latestreplies':[['format.posts']],'sort.mostreplied':[['format.posts']],'sort.mostviewed':[['format.posts']],'sort.hottest':[['format.posts']],'sort.latestliked':[['format.threads','format.large','format.headline']],'sort.mostliked':[['format.threads','format.large','format.headline']],'period.last12h':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last24h':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last3d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last7d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']],'period.last30d':[['sort.latestreplies'],['sort.latestliked'],['sort.latest'],['sort.hottest']]}" data-isdefault="">
+			<form action="flex.php" method="post" onsubmit="return Flex.prepareSubmit(this);" data-submit="options">
+                <input type="hidden" name="_csrf" value="4101f6d067de315ecd96de6a229ae299">
+				<input type="hidden" name="do" value="saveoptions">
+				<input type="hidden" name="setdefault" value="no">
+				<input type="hidden" name="ignoreinput" value="no">
+				<input type="hidden" name="flex[Forum_forumsLeft1][idSuffix]" value="">
+				<input type="hidden" name="flex[Forum_forumsLeft1][_flexForm_]" value="flexForm">
+				<input type="hidden" name="flex[Forum_forumsLeft1][modelData]" value="4xGXIhEqqB6cj40o/Hhq8NBrSGStgDmf4xLZBc9aR3B4RfbHSuEVZ8PjbTPl7l7Tv9XR8eGvvwgfJf+E+/SG4AIhkWCh073pnTS/dyrj1G+p91oVxj6tWudAKZpKxYGPB7Nbe4OaWWg0vPkdq7IoPsvETm33XBxxwlSujdBhF4eJVi5bAbpCtln8KMlRnIr/2KbP84GYdLVw2OS3owE1vZuAAJtz7EVV5aDGD2Fq7SK9Kqbvii958so4nVMyNiQ+IR6cRWcrrY5Nc/EJ66koOZcI573mxMQP8qcuQWJ8tdGH92WEraDUmInt5twoZv2ey2E1ywbjbO0NWfY2FhuSAu6aTQOO+KRl8hl42U30mx1GI1+C9Zj+4NlG4SToh2SjaSfnzgBHI/kitNQrOELu60LbaxWaL80tz64Ii0Vxd/LpNE1Szi92jmdy+Iou8Nrsub5cwZaSIG7NyzZ0+lQl25gMJyJRcBV31gJNvIXBuSjgbdrAQ1WWZPcAGDbusN7avnQVb5xamckdjGmo2m0dUxcqpqT1o2dC6+0xXhutnoWxe2ji9jUqzJghDhBk4Y/PrSY4Zpj5HcndeWEO9m/8VXPkTrAEylb8WmY6VK9jIMWen1xLJx+XirIDkmiiC9aDG8cuM/TzGbloGXKvbYAIy5t+bsr2siNUpG5+FQf1WVOcrQrffxF9MYXhZ2aMA+G1jeWAzGoHPJC4Z3VQh4V9rkBERDB5/ZldCca5u/Uj8yv/XWBkMhcTfFNoV9Bd3wKLMWV0DVtjYUllTlX1M9TT7JA/rq5iTlzXie8sd8VObknu7EKCtJlrCEIrZ3HTxNGT31WMcqRtoqjaQYjUx7hzwdmOuSs3VUdhC63PgRqAl8fmO/qlUyU2AgPjTiMTXzIV5oMo0yruwLo0RO4tAeS8+mjZ7DU9QWbLexLIJeVW98mQqfJkYN1zNxB3Gwz9qXPQVvfwzl8hC7gWLLCIPepEONvqPqcbm5ny2c1eT+mOnqg2gziwDi6mgDwiMZDshB/ILtOS2z9cFHjGSXE2Mht2uQqZQjeVN6EVOu+cl+9Z0rX85bH+Opz1We5HV+1BjwVDtlQxakcBGHtQ6zsynSMzH0cCoN0NuHE/414bpltmgKSzV1Ml1M2QOr8Ri/2aSQFa4CcR6S8jfEC1ZZQQP27dC61D02EFewCmTMW+l22KbhFgRPSWND2WUJGBJAR0AxG6duMc0KufFx4FkGiOJA9tdlPcUid0Z2Kf5DDgwb3AxnaVXd2l//mYuKCLuOiosQiWqLBppAbHIyYobtOZd/rGZJcqpC6LtLbxuAtN++PDhBFKwxw6xrIrARDxo5BIFOOL8hATWqXanB0i1jnZVlBSwjAHZdi2vUo5wE8BnThJFmVbaNJXjnSqJK2rff0sk6Zo5O2GDceouZ1O79Vc2m+Lfi3Rej7N/kG6oDkWK739IQXUx0omXkw7dFb0XTjWat5+3osWZaulkPaHFykQX17jDSYOylMFKxREwH4e5DUaEUZQF8eykHUaeY1D7L/ok4x2ZH92yxM/Y5WnDLeLMHEBKJSUlGJZAKDyRaot+DjlEJqWT3LngfjVcF0vzUcXfmerRvB7JVVZcgoRrW8xhHMPJ5xYdxldUqrnHezNp9P8YozYv0tCBIaJEstAWx+CYn8XFSPFF/ZSuq7mk9EAaxgFRa0TiJM05kFZdVZloNI25K0r0rCeVTUwuR5jz3VPOMZUE/oFxa1mLvpx6fodERPcVZNweaWvCnn16azv3teZ0fqimA0KAYx67DtQxiZch5x6O82K9kh4xEceGFGdupvRA9jk1do3L7I1PVetbPCdOpXr/MUYzSKtbXejprWKzQJ5X7YmvwtamL8x65Uhd+6b+AM27fk+nLtYIKJ9NE3kT2xuPqIxUpK0yJv1pxEWrvi6CHWmnp5Bm4l1Pguwg71c53Xw/ahyJ0BFqSG7bnJCv5N9cw4JRTgIWMGY9CSTdaIq3XOIhinSdMiIFGDCHiZlQTHG94pdeaC2RW2Fyyalw0X9WQbDAGfL6fT7eh+VZOqji+iKxkUT0UkVqEEZnpTD4UYGcDk9cOtnxIfCj8RO0lypxQDYH4FWlowHL9sK3aB1zqo3nnwDfTEdkFSUpQXMx7/AFRiHHtGqhF/sm+4Jm/dAvXGR/UrV3Gtnde9rxQF2wvAOp3fObTuOpbGDhMNKtUNhOzEErGWp3FjYSurW4pA=">
+                <div class="head">
+	<ul>
+					<li class="left"><h2><a class="highlight light options flexTitle"><span> Forums / Latest Replies</span></a></h2></li>
+				<li class="loader"></li>
+				
+	</ul>
+</div>
+
+                	<div class="options">
+		<div>
+			<div class="overlay overlay--options forum__flexoptions shell flexoptions">
+				<div class="overlay__title">
+					<span class="overlay__icon overlay__icon--options overlay__icon--forumoptions"></span>Forum Block Settings
+				</div>
+				<div class="overlay__content">
+					<div class="flexcontrols">
+	<div class="flexcontrols__row">
+		<div class="flexcontrols__cell flexcontrols__cell--forum">
+            	<p class="flexcontrols__title">Show Forum</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="all" id="flex[Forum_forumsLeft1][forum]_all" name="flex[Forum_forumsLeft1][forum]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_all">All Forums</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="137" id="flex[Forum_forumsLeft1][forum]_137" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_137">Interactive Trading</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="71" id="flex[Forum_forumsLeft1][forum]_71" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_71">Trading Systems</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="11" id="flex[Forum_forumsLeft1][forum]_11" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_11">Trading Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="" onclick="Flex.toggleFilteredForumsState(this);" value="69" id="flex[Forum_forumsLeft1][forum]_69" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_69">Platform Tech</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="74" id="flex[Forum_forumsLeft1][forum]_74" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_74">Broker Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="206" id="flex[Forum_forumsLeft1][forum]_206" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_206">Prop Firm Discussion</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="49" id="flex[Forum_forumsLeft1][forum]_49" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_49">Trading Journals</label>
+					</span>
+	</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" class="isFiltered" onclick="Flex.toggleFilteredForumsState(this);" value="56" id="flex[Forum_forumsLeft1][forum]_56" name="flex[Forum_forumsLeft1][forum]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+		<span>
+            				<label for="flex[Forum_forumsLeft1][forum]_56">Rookie Talk</label>
+					</span>
+	</div>
+</li>
+
+	</ul>
+</div>
+
+			<div class="alert excludedforums  hidden">
+				<div class="alert__title title">
+					Grayed forums not included when sorted by <span class="nowrap">'<span class="excludedforums__sortname"></span>.'</span>
+				</div>
+			</div>
+		</div>
+		<div class="flexcontrols__cell flexcontrols__cell--container">
+			<div class="flexcontrols__row">
+				<div class="flexcontrols__cell flexcontrols__cell--format">	<p class="flexcontrols__title">Display Format</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="threads" id="flex[Forum_forumsLeft1][format]_threads" name="flex[Forum_forumsLeft1][format]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][format]_threads">Threads</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="posts" id="flex[Forum_forumsLeft1][format]_posts" name="flex[Forum_forumsLeft1][format]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][format]_posts">Replies</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+ </div>
+				<div class="flexcontrols__cell flexcontrols__cell--sort">	<div class="flexcontrols__select">
+		<p class="flexcontrols__title"><label for="select_Forum_forumsLeft1items">Display Items</label></p>
+		<select id="select_Forum_forumsLeft1items" name="flex[Forum_forumsLeft1][items]" class="button"><option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5" selected="selected" data-isdefault="true">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+<option value="13">13</option>
+<option value="14">14</option>
+<option value="15">15</option>
+<option value="16">16</option>
+<option value="17">17</option>
+<option value="18">18</option>
+<option value="19">19</option>
+<option value="20">20</option>
+</select>
+	</div>
+</div>
+			</div>
+			<div class="flexcontrols__row">
+				<div class="flexcontrols__cell flexcontrols__cell--items">	<p class="flexcontrols__title">Sort By</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio flexcontrols__list--hidedisabled">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latest" id="flex[Forum_forumsLeft1][sort]_latest" name="flex[Forum_forumsLeft1][sort]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latest">Latest</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="hottest" id="flex[Forum_forumsLeft1][sort]_hottest" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_hottest">Hot</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latestreplies" id="flex[Forum_forumsLeft1][sort]_latestreplies" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latestreplies">Last Replied</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostreplied" id="flex[Forum_forumsLeft1][sort]_mostreplied" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostreplied">Most Replied</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostviewed" id="flex[Forum_forumsLeft1][sort]_mostviewed" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostviewed">Most Viewed</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="latestliked" id="flex[Forum_forumsLeft1][sort]_latestliked" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_latestliked">Latest Liked</label>
+			</div>
+</li>
+<li class="radiolist__item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input onclick="Flex.toggleFilteredForumsStateFromSort(this);" type="radio" value="mostliked" id="flex[Forum_forumsLeft1][sort]_mostliked" name="flex[Forum_forumsLeft1][sort]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio">
+        			<label for="flex[Forum_forumsLeft1][sort]_mostliked">Best Liked</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+</div>
+				<div class="flexcontrols__cell flexcontrols__cell--period">	<p class="flexcontrols__title">Sort Period</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last12h" id="flex[Forum_forumsLeft1][period]_last12h" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last12h">Last 12 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last24h" id="flex[Forum_forumsLeft1][period]_last24h" name="flex[Forum_forumsLeft1][period]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last24h">Last 24 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last3d" id="flex[Forum_forumsLeft1][period]_last3d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last3d">Last 48 Hours</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last7d" id="flex[Forum_forumsLeft1][period]_last7d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last7d">Last 7 Days</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="last30d" id="flex[Forum_forumsLeft1][period]_last30d" name="flex[Forum_forumsLeft1][period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Forum_forumsLeft1][period]_last30d">Last 30 Days</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+					<div class="overlay__pad overlay__pad--notdefault"></div>
+				</div>
+				<table class="overlay__controls overlay__controls--notdefault">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__error overlay__error--options overlay__button overlay__button--disabled flexOptionsError" data-touchable></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexOptionsSubmit" name="flexSettings" value="Apply Settings" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelOptions" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"><a href="javascript:void(0);" class="overlay__button flexDefaultOptions" data-touchable=""><span>Default Settings</span></a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div>
+			<div class="overlay overlay--filters forum__flexfilters shell flexfilters">
+				<div class="overlay__title">
+					<span class="overlay__title-icon"><svg class="svg svg--misc-funnel" width="10" height="9"><use href="resources/svg/icons.svg?4505d42e#misc-funnel"/></svg></span>Forum Block Filter
+				</div>
+				<div class="overlay__content">
+                    
+					<div class="overlay__pad "></div>
+				</div>
+				<table class="overlay__controls ">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__message overlay__message--invisible">Saving&hellip;</td>
+							<td class="overlay__error overlay__error--filter overlay__button overlay__button--disabled flexFilterError"></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexFilterSubmit" name="flexFilters" value="Apply Filter" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelFilters" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+			</form>
+            <ul class="body flexposts">
+    <li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1583958_7.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021770#post16021770"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span>Gelubrin
+							replied &lt; 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 <span class="flexposts__storylabel">image</span> 							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021770#post16021770"
+													>EURUSD &amp; GOLD</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021769#post16021769"
+													>
+							delakarokoe
+							replied 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 Yes Mr. Bakker, I'm looking forward to seeing you next Monday after your live trading.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021769#post16021769"
+													>Signals with Moving Averages</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1878736_6.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021767#post16021767"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>ThaoAnh
+							replied 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									  <span class="flexposts__storylabel">image</span>   <span class="flexposts__storylabel">image</span>   <span class="flexposts__storylabel">image</span> 							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021767#post16021767"
+													>Any pair which can be traded</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2419093_7.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021766#post16021766"
+													>
+							Biron
+							replied 2 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 At least for now, I be more careful with HK5. It's doing the opposite of what the price is showing. 3 fake-outs in the past 3 days. <img data-emoji="man-shrugging" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f937-200d-2642-fe0f.png?v=15.1">							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021766#post16021766"
+													>B1 Sandbox</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021765#post16021765"
+													>
+							TrenchBaby
+							replied 2 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Name a more iconic duo than Gold &amp; 3600							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021765#post16021765"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2739878_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021764#post16021764"
+													>
+							abood88448
+							replied 2 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									good morning people. seems we have a pullback to yesterdays POC INTERESTING,							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021764#post16021764"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021763#post16021763"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 5%)" class="mirs__icon mirs__icon--medium"></span></span>Fnjb
+							replied 2 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Im not quite sure what London will do. It might retest my entry position, so I will just set my trailing first. If it go break hard above my entry point, then my interest point to ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021763#post16021763"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021761#post16021761"
+													>
+							delakarokoe
+							replied 3 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 he ran away and we haven't met in a long time. oh man							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021761#post16021761"
+													>Signals with Moving Averages</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021759#post16021759"
+													>
+							delakarokoe
+							replied 6 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 yes Mr, Bakker. I will try to be more confident. thank you...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021759#post16021759"
+													>Signals with Moving Averages</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021758#post16021758"
+													><span class="mirs__container mirs_container" ><span title="Low Impact Member (top 7%)" class="mirs__icon mirs__icon--low"></span></span>nick124
+							replied 7 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									dont like the pa better protect each dollar i made							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021758#post16021758"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2462148_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021757#post16021757"
+													>
+							RRF007
+							replied 7 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Take short, market breaks resistance and take long, market breaks support.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021757#post16021757"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021756#post16021756"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Fadhl
+							replied 7 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Good day! Thanksgiving...Hence price will consolidate until Tuesday. Here the consolidation area. You may sell the top and buy the low.  <span class="flexposts__storylabel">image</span> 							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021756#post16021756"
+													>Nasdaq-Simple Intraday Strategy</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021755#post16021755"
+													>
+							BigPopBB
+							replied 8 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 Very risky brother, well you're honestly gambling this, although I do still believe it will go down. Hope it goes your way tho, I personally have a short position at 3575							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021755#post16021755"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar153103_26.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021753#post16021753"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>babayaga
+							replied 10 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									another version of &quot;gold bookmap&quot;  <span class="flexposts__storylabel">video</span>  with &quot;pleasant masculine voice&quot; telling about buying or selling point.., of course can be almost at once.., so to follow &quot;your ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021753#post16021753"
+													>Rock paper scissors</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021751#post16021751"
+													>
+							delakarokoe
+							replied 11 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 thank you bro. i will try. i hope i can get through this well							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021751#post16021751"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar176073_2.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021749#post16021749"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span>johncen
+							replied 12 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 it does closed back above pre London and since stayed above. However lack of momentum so far							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021749#post16021749"
+													>The Swamp</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar176073_2.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021747#post16021747"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span>johncen
+							replied 13 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									slow day so far~ bull retained 0960 though let see if we can push higher~ at least 1020-30 needed							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021747#post16021747"
+													>Only EURUSD</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1011004_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021746#post16021746"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>BeeTogether
+							replied 15 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Risky sell at 3570 TP Mitis magnet							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021746#post16021746"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021745#post16021745"
+													>
+							AnuragD
+							replied 16 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									EU just gives dog shit PA and the only motive of EU is to stop hunt if you make a opinion based on PA in EU it will always be wrong.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021745#post16021745"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2419093_7.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021744#post16021744"
+													>
+							Biron
+							replied 16 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Scalping whatever i can get asx on runaway mode +T2, euraud +7.8, HK5 -6.5 (cut)							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021744#post16021744"
+													>B1 Sandbox</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021741#post16021741"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>F.g
+							replied 18 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 <span class="flexposts__storylabel">image</span>  . . . . &#924;&#945;&#962; &#946;&#945;&#963;&#945;&#957;&#953;&#950;&#959;&#965;&#957; &#967;&#959;&#957;&#964;&#961;&#945; &#959;&#953; &#924;&#960;&#945;&#947;&#955;&#945;&#956;&#945;&#948;&#949;&#962; . . . . <img data-emoji="sunny" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/2600-fe0f.png?v=15.1"><img data-emoji="stuck_out_tongue_winking_eye" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f61c.png?v=15.1"><img data-emoji="sunny" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/2600-fe0f.png?v=15.1">							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021741#post16021741"
+													>EURUSD</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar153103_26.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021740#post16021740"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>babayaga
+							replied 20 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									challenging &quot;twenty pips&quot; scalp today with gold <img data-emoji="roller_skate" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f6fc.png?v=15.1"><img data-emoji="slot_machine" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f3b0.png?v=15.1"><img data-emoji="monkey_face" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f435.png?v=15.1"> one position.., second can be manually .., or to add in direction (?!) first attempt ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021740#post16021740"
+													>Rock paper scissors</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar944023_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021739#post16021739"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Headland
+							replied 22 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									G/M. Great recovery by the bulls y/day, post U.s data, resulted in a &gt; 30day adr inverted pinbar/hanging man type dly candle. So far today, the downside p/back from 3129 YH (@ the ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021739#post16021739"
+													>Cable Update (GBPUSD)</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2204338_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021736#post16021736"
+													>
+							Leocollins
+							replied 23 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 I love your confidence boss,you know when you understand how the market works, patience becomes easy...<img data-emoji="smiley" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f603.png?v=15.1"><img data-emoji="smiley" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f603.png?v=15.1">...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021736#post16021736"
+													>EURUSD only</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021731#post16021731"
+													>
+							BigPopBB
+							replied 26 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Cancerous price action, can't even deliver the 100 pips chop, chop after chop, I'm just gonna skip today							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021731#post16021731"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar860824_15.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021718#post16021718"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Macd-rsi
+							replied 34 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Houthis have been fucked  <span class="flexposts__storylabel">url</span> 							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021718#post16021718"
+													>RSI-Trading (Nasdaq)</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1549573_2.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021717#post16021717"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Bflyfx
+							replied 35 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									eu below 1.0990 still bearish							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021717#post16021717"
+													>Cable Update (GBPUSD)</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1549573_2.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021715#post16021715"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Bflyfx
+							replied 37 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 If we go to 63K is another sell and we are targeting the lows on daily							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021715#post16021715"
+													>Bitcoin Pro</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021712#post16021712"
+													><span class="mirs__container mirs_container" ><span title="Low Impact Member (top 7%)" class="mirs__icon mirs__icon--low"></span></span>nick124
+							replied 38 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Ye im out							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021712#post16021712"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar358553_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021711#post16021711"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 4%)" class="mirs__icon mirs__icon--medium"></span></span>ActionScalpr
+							replied 38 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Hi, good question. Actually i have bought more thatn 100 lots and made several times more money, but i wanted to share only this, because im comfortable to share only part of my ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021711#post16021711"
+													>Part of my trading system for inspiration</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1011004_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021710#post16021710"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>BeeTogether
+							replied 39 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									US are off today and London is ranging. Could be a slow painful one.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021710#post16021710"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar267720_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021707#post16021707"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Dutchy Daxy
+							replied 44 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									NQ long 1 lot 266 Closed at 304 ES Long 7228 Closed at 7238 MNQ long 26.255 above the D VWAP T1 +39/40p 3 lot. 1 Left for 300+ Closed BE							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021707#post16021707"
+													>Swing Trades DAX/DOW/NQ/GOLD</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar229933_19.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021706#post16021706"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>hoda
+							replied 45 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 Long time indeed! <img data-emoji="smile" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f604.png?v=15.1"> Great to hear that MT5 is working well for you.<img data-emoji="fire" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f525.png?v=15.1"><img data-emoji="+1" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f44d.png?v=15.1"><img data-emoji="+1" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f44d.png?v=15.1"><img data-emoji="muscle" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f4aa.png?v=15.1"><img data-emoji="clap" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f44f.png?v=15.1"><img data-emoji="clap" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f44f.png?v=15.1"><img data-emoji="clap" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f44f.png?v=15.1">							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021706#post16021706"
+													>Cable Update (GBPUSD)</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021704#post16021704"
+													>
+							AnuragD
+							replied 48 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 I also expect next week and the week next to that as red but lets see till where this push goes this week.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021704#post16021704"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021703#post16021703"
+													><span class="mirs__container mirs_container" ><span title="Low Impact Member (top 7%)" class="mirs__icon mirs__icon--low"></span></span>nick124
+							replied 50 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									well i think if there is going to be a rally it would be quick if its daily honestly and it wont let anyone enter lol thats what it does go in straight line up and then keep ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021703#post16021703"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2663276_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021702#post16021702"
+													>
+							FromMyDesk
+							replied 52 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									SUI20 <img data-emoji="arrow_up" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/2b06-fe0f.png?v=15.1"> 14826.50 SL: 25090.18 <img data-emoji="dart" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f3af.png?v=15.1"> no target <img data-emoji="arrow_up" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/2b06-fe0f.png?v=15.1"> 14814.50 SL: 25090.18 <img data-emoji="dart" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f3af.png?v=15.1"> no target							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021702#post16021702"
+													>Any pair which can be traded</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2161045_14.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021701#post16021701"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>asiforetold
+							replied 53 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									gold looks like its trapping early buyers rn early longs keep stacking near 3450 support and this weekly candle could close bullish making everyone FEEL SAFE then it just bleeds ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021701#post16021701"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021700#post16021700"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>andvk74
+							replied 53 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Where's THE MONEY???							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021700#post16021700"
+													>EURUSD only</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar1038017_8.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021699#post16021699"
+													><span class="mirs__container mirs_container" ><span title="Medium Impact Member (top 3%)" class="mirs__icon mirs__icon--medium"></span></span>Luxyus
+							replied 53 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									i m still on the buy side, adding..							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021699#post16021699"
+													>USD/CHF</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar2734968_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021696#post16021696"
+													>
+							HappyToes
+							replied 57 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									Maybe not worth trading today at all. US thanksgiving really having an impact. Other indices as well no movement even at London open.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021696#post16021696"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021694#post16021694"
+													><span class="mirs__container mirs_container" ><span title="Low Impact Member (top 7%)" class="mirs__icon mirs__icon--low"></span></span>nick124
+							replied 1 hr 1 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									ugly pa gonna hold and will be back in few hours							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021694#post16021694"
+													>Gold with No Drama</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar151993_4.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021693#post16021693"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>birdland
+							replied 1 hr 3 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									 long not seen..i switched to mt5 and it was the best decision. the only problem is that i have to code indicators and EA new, with ai np.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021693#post16021693"
+													>Cable Update (GBPUSD)</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar968772_7.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021688#post16021688"
+													><span class="mirs__container mirs_container" ><span title="Low Impact Member (top 10%)" class="mirs__icon mirs__icon--low"></span></span>nic9man
+							replied 1 hr 7 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									I think we got two main options here. Either the channel holds and we go down directly or we complete a small wedge to take out the last highs around 1.1010 before heading down.							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021688#post16021688"
+													>EURUSD only</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar453056_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021682#post16021682"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Nala66
+							replied 1 hr 16 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									What can go wrong?<img data-emoji="hot_face" alt="" width="18" height="18" loading="lazy" class="emoji" src="https://resources.faireconomy.media/images/emojis/64/1f975.png?v=15.1"> Look at this 15 min chart and see I have a bullish HD entry. Then the darn thing rubs into a bearish div at the ZOO. Bugger me if it doesn't run into ...							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021682#post16021682"
+													>Trading the Cable swings via averages</a></span>			</span>
+		</div>
+	</div>
+	</li>
+<li class="flexposts__item flexposts__post ">
+
+	<div class="flexposts__post-reply">
+		<div class="flexposts__post-reply-avatar">
+			<div class="usernamedisplay large     "><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/medium/avatar267720_1.gif" height="40" width="40"></span></div>
+		</div>
+		<div class="flexposts__post-reply-info">
+			<span class="flexposts__title title">
+				<span class="flexposts__nowrap normal nowrap">
+					<a
+															href="/thread/post/16021681#post16021681"
+													><span class="mirs__container mirs_container" ><span title="High Impact Member (top 1%)" class="mirs__icon mirs__icon--high"></span></span>Dutchy Daxy
+							replied 1 hr 17 min ago<span class="icon icon--green-go"></span><span class="flexposts__reply-hover"></span></a>				</span>
+							</span>
+			<p class="flexposts__preview  fader copy" data-line-height="16" data-num-lines="2">
+									MNQ short 26.222 last lot T1 +52/53p 3 lot 1 left/Closed +48/49p							</p>
+            			<span class="flexposts__caption flexposts__caption--fade caption">
+				<span class="title"><img class="svg-img svg-img--document-database" width="12" height="13" src="resources/svg/images/document/database.svg?d3909d0f"><a
+															href="/thread/post/16021681#post16021681"
+													>Swing Trades DAX/DOW/NQ/GOLD</a></span>			</span>
+		</div>
+	</div>
+	</li>
+
+</ul>
+
+                        	<div class="foot">
+		<ul>
+            				<li class="more">
+                    						<span class="maximum darktext">Maximum Allowed</span>
+									</li>
+			            		</ul>
+	</div>
+
+		</div>
+]]></flex>

@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<flex><![CDATA[		<div class="flexBox trades_positions dual trades_positions--dual trades_positions--more" id="flexBox_flex_trades/positions_tradesPositions" data-more="2" data-initcallback="trades_positions" data-visiblejs="[]" data-disablejs="[]" data-isdefault="">
+			<form action="flex.php" method="post" onsubmit="return Flex.prepareSubmit(this);" data-submit="options">
+                <input type="hidden" name="_csrf" value="4101f6d067de315ecd96de6a229ae299">
+				<input type="hidden" name="do" value="saveoptions">
+				<input type="hidden" name="setdefault" value="no">
+				<input type="hidden" name="ignoreinput" value="no">
+				<input type="hidden" name="flex[Trades/Positions_tradesPositions][idSuffix]" value="">
+				<input type="hidden" name="flex[Trades/Positions_tradesPositions][_flexForm_]" value="flexForm">
+				<input type="hidden" name="flex[Trades/Positions_tradesPositions][modelData]" value="">
+                
+
+<div class="head">
+	<ul>
+                    				<li class="left"><h2><a class="highlight light options flexTitle"><span>Positions / Live Accounts</span></a></h2></li>
+							<li class="loader"></li>
+	</ul>
+</div>
+
+                	<div class="options">
+		<div>
+			<div class="overlay overlay--options trades_positions__flexoptions shell flexoptions">
+				<div class="overlay__title">
+					<span class="overlay__icon overlay__icon--options overlay__icon--trades_positionsoptions"></span>Positions Settings
+				</div>
+				<div class="overlay__content">
+					<div class="flexcontrols">
+	<div class="flexcontrols__row">
+		<div class="flexcontrols__cell flexcontrols__cell--metertype">
+            	<p class="flexcontrols__title">Meter Type</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="traders" id="flex[Trades/Positions_tradesPositions][trades/positions/type]_traders" name="flex[Trades/Positions_tradesPositions][trades/positions/type]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Positions_tradesPositions][trades/positions/type]_traders">Traders</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="lots" id="flex[Trades/Positions_tradesPositions][trades/positions/type]_lots" name="flex[Trades/Positions_tradesPositions][trades/positions/type]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Positions_tradesPositions][trades/positions/type]_lots">Lots</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="dual" id="flex[Trades/Positions_tradesPositions][trades/positions/type]_dual" name="flex[Trades/Positions_tradesPositions][trades/positions/type]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Positions_tradesPositions][trades/positions/type]_dual">Traders and Lots</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+
+		</div>
+	</div>
+</div>
+
+					<div class="overlay__pad overlay__pad--notdefault"></div>
+				</div>
+				<table class="overlay__controls overlay__controls--notdefault">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__error overlay__error--options overlay__button overlay__button--disabled flexOptionsError" data-touchable></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexOptionsSubmit" name="flexSettings" value="Apply Settings" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelOptions" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"><a href="javascript:void(0);" class="overlay__button flexDefaultOptions" data-touchable=""><span>Default Settings</span></a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div>
+			<div class="overlay overlay--filters trades_positions__flexfilters shell flexfilters">
+				<div class="overlay__title">
+					<span class="overlay__title-icon"><svg class="svg svg--misc-funnel" width="10" height="9"><use href="resources/svg/icons.svg?4505d42e#misc-funnel"/></svg></span>
+				</div>
+				<div class="overlay__content">
+                    
+					<div class="overlay__pad "></div>
+				</div>
+				<table class="overlay__controls ">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__message overlay__message--invisible">Saving&hellip;</td>
+							<td class="overlay__error overlay__error--filter overlay__button overlay__button--disabled flexFilterError"></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexFilterSubmit" name="flexFilters" value="Apply Filter" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelFilters" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+			</form>
+            <table class="trades_positions__table">
+	<thead data-sortfield="" data-sortorder="asc">
+	<tr>
+        		    <th class="trades_positions__header trades_positions__header--currency currency">Instrument</th>
+        		<th class="trades_positions__header trades_positions__header--long long">
+			<span class="trades_positions__label trades_positions__label--traders traders">
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal traders" data-sort="traders_long">Long Traders</a>
+					</span>
+							</span>
+			<span class="trades_positions__label trades_positions__label--lots lots">
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal lots" data-sort="long_lots">Long Lots						</a>
+					</span>
+						</span>
+			<span class="trades_positions__label trades_positions__label--dual dual">
+				<strong>Long</strong>
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal traders" data-sort="traders_long">Traders</a>
+					</span>
+				 /
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal lots" data-sort="long_lots">Lots</a>
+					</span>
+							</span>
+		</th>
+		<th class="trades_positions__header trades_positions__header--short short">
+			<span class="trades_positions__label trades_positions__label--traders traders">
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal traders" data-sort="traders_short">Short Traders</a>
+					</span>
+							</span>
+			<span class="trades_positions__label trades_positions__label--lots lots">
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal lots" data-sort="short_lots">Short Lots</a>
+					</span>
+							</span>
+			<span class="trades_positions__label trades_positions__label--dual dual">
+				<strong>Short</strong>
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal traders" data-sort="traders_short">Traders</a>
+					</span>
+				 /
+									<span class="sort ">
+						<a href="javascript:void(0);" class="internal lots" data-sort="short_lots">Lots</a>
+					</span>
+							</span>
+		</th>
+		<th class="trades_positions__header trades_positions__header--detail detail">Detail</th>
+	</tr>
+	</thead>
+</table>
+<div class="trades_positions__row trades_positions__row--closed entry closed first" data-row="0">
+	<table class="trades_position trades_position--lots_unavailable">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>Gold/USD</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_0]" value="XAUUSD">
+		<app-autocomplete
+		id="currency_suggest_1"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_1-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>55%</strong> 95 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">77 Traders <strong>45%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 55%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 45%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 35%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 65%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>35%</strong> 0.0 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">0.0 Lots <strong>65%</strong></span></li>
+					</ul>
+											<span class="trades_position__lots-unavailable-message">Lots not available for this instrument.</span>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="XAUUSD">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>Gold/USD Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="1">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>EUR/USD</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_1]" value="EURUSD">
+		<app-autocomplete
+		id="currency_suggest_2"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_2-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>58%</strong> 75 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">54 Traders <strong>42%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 58%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 42%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 68%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 32%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>68%</strong> 53.4 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">24.8 Lots <strong>32%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="EURUSD">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>EUR/USD Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="2">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>GBP/USD</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_2]" value="GBPUSD">
+		<app-autocomplete
+		id="currency_suggest_3"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_3-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>60%</strong> 39 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">26 Traders <strong>40%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 60%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 40%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 51%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 49%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>51%</strong> 8.4 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">8.0 Lots <strong>49%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="GBPUSD">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>GBP/USD Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="3">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>USD/JPY</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_3]" value="USDJPY">
+		<app-autocomplete
+		id="currency_suggest_4"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_4-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>51%</strong> 27 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">26 Traders <strong>49%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 51%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 49%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 46%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 54%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>46%</strong> 5.4 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">6.3 Lots <strong>54%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="USDJPY">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>USD/JPY Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="4">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>GBP/JPY</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_4]" value="GBPJPY">
+		<app-autocomplete
+		id="currency_suggest_5"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_5-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>72%</strong> 26 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">10 Traders <strong>28%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 72%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 28%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 50%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 50%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>50%</strong> 2.2 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">2.2 Lots <strong>50%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="GBPJPY">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>GBP/JPY Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="5">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>AUD/CAD</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_5]" value="AUDCAD">
+		<app-autocomplete
+		id="currency_suggest_6"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_6-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>63%</strong> 22 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">13 Traders <strong>37%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 63%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 37%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 97%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 3%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>97%</strong> 28.3 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">0.9 Lots <strong>3%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="AUDCAD">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>AUD/CAD Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="6">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>USD/CAD</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_6]" value="USDCAD">
+		<app-autocomplete
+		id="currency_suggest_7"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_7-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>45%</strong> 14 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">17 Traders <strong>55%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 45%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 55%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 74%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 26%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>74%</strong> 6.8 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">2.3 Lots <strong>26%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="USDCAD">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>USD/CAD Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div><div class="trades_positions__row trades_positions__row--closed entry closed " data-row="7">
+	<table class="trades_position ">
+	<tbody>
+		<tr>
+            			<td class="trades_position__cell trades_position__cell--currency currency" data-type="position">
+				<span class="flexExternalOption" data-type="Market/Currency"><div class="currency_suggest  ">
+	<form method="get" action="">
+		<a class="currency" data-touchable>USD/CHF</a>
+		<input type="hidden" name="flex[Trades/Positions_tradesPositions][market/currency_7]" value="USDCHF">
+		<app-autocomplete
+		id="currency_suggest_8"
+				                                                
+        
+		data-autoselect="true">
+	<input
+			id="currency_suggest_8-input"
+			name="pair"
+			                        			type="text"
+									autofocus
+			data-hj-allow
+			maxlength="32"
+			data-lpignore="true"
+			autocomplete="off"
+			placeholder="Instrument">
+
+	
+	
+	<ul role="listbox" style="display: none;"></ul>
+</app-autocomplete>
+		<input type="submit" class="button button--pressable" value="Save" data-touchable="">
+	</form>
+</div>
+</span>
+			</td>
+            			<td class="trades_position__cell trades_position__cell--chart chart" data-touchable>
+				<div class="trades_position__chart trades_position__chart--traders traders">
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>56%</strong> 15 Traders</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">12 Traders <strong>44%</strong> </span></li>
+					</ul>
+					<ul class="trades_position__bars bars">
+													<li style="width: 56%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 44%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+				</div>
+				<div class="trades_position__chart trades_position__chart--lots lots">
+					<ul class="trades_position__bars bars" title="Open Details">
+													<li style="width: 81%;" class="trades_position__bar trades_position__bar--long long"><span class="bar"></span></li>
+																			<li style="width: 19%;" class="trades_position__bar trades_position__bar--short short"><span class="bar"></span></li>
+											</ul>
+					<ul class="trades_position__labels labels">
+						<li class="trades_position__label trades_position__label--long long"><span class="label"><strong>81%</strong> 4.2 Lots</span></li>
+						<li class="trades_position__label trades_position__label--short short"><span class="label">1.0 Lots <strong>19%</strong></span></li>
+					</ul>
+									</div>
+			</td>
+			<td class="trades_position__cell trades_position__cell--detail detail">
+				<a title="Open Detail" href="javascript:void(0);" data-currency="USDCHF">Open</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div class="tradespositiondetail overlay detail nest datagrid">
+	<div class="overlay__title"><span class="overlay__icon overlay__icon--trades_positiondetails"></span>USD/CHF Position Detail</div>
+	<div class="overlay__content">
+		<div class="tradespositiondetail__contents"></div>
+		<div class="overlay__pad"></div>
+	</div>
+	<div class="overlay__controls">
+		<div class="overlay__buttons">
+			<div class="overlay__submits">
+				<a href="javascript:void(0);" class="overlay__button" data-touchable=""><span>Exit Detail View</span></a>
+			</div>
+		</div>
+		<div class="overlay__inset-bottom-padding"></div>
+	</div>
+</div>
+
+</div>
+
+	
+
+
+
+
+
+                        
+		</div>
+]]></flex>

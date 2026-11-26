@@ -1,0 +1,1457 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<flex><![CDATA[		<div class="flexBox trades_leaderboard" id="flexBox_flex_trades/leaderboard_tradesLeaderboard" data-more="2" data-initcallback="leaderboard" data-updatecallback="leaderboard" data-visiblejs="[]" data-disablejs="[]" data-isdefault="1">
+			<form action="flex.php" method="post" onsubmit="return Flex.prepareSubmit(this);" data-submit="options">
+                <input type="hidden" name="_csrf" value="4101f6d067de315ecd96de6a229ae299">
+				<input type="hidden" name="do" value="saveoptions">
+				<input type="hidden" name="setdefault" value="no">
+				<input type="hidden" name="ignoreinput" value="no">
+				<input type="hidden" name="flex[Trades/Leaderboard_tradesLeaderboard][idSuffix]" value="">
+				<input type="hidden" name="flex[Trades/Leaderboard_tradesLeaderboard][_flexForm_]" value="flexForm">
+				<input type="hidden" name="flex[Trades/Leaderboard_tradesLeaderboard][modelData]" value="">
+                
+<div class="head">
+	<ul>
+        			<li class="left"><h2><a class="highlight light options flexTitle"><span>November Leaderboard / Live Accounts</span></a></h2></li>
+				<li class="loader"></li>
+        
+	</ul>
+</div>
+
+                	<div class="options">
+		<div>
+			<div class="overlay overlay--options trades_leaderboard__flexoptions shell flexoptions">
+				<div class="overlay__title">
+					<span class="overlay__icon overlay__icon--options overlay__icon--trades_leaderboardoptions"></span>Leaderboard Options
+				</div>
+				<div class="overlay__content">
+					<div class="flexcontrols">
+	<div class="flexcontrols__row">
+		<div class="flexcontrols__cell flexcontrols__cell--rankperiod">
+            	<p class="flexcontrols__title">Ranking Period</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="thisweek" id="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thisweek" name="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thisweek">This Week</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="thismonth" id="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thismonth" name="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thismonth">This Month</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="thisyear" id="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thisyear" name="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Leaderboard_tradesLeaderboard][trades/period]_thisyear">This Year</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+
+		</div>
+		<div class="flexcontrols__cell flexcontrols__cell--accounttype">
+            	<p class="flexcontrols__title">Brokerage Account Type</p>
+
+<div class="flexcontrols__listcontainer flexcontrols__listcontainer--radio ">
+	<ul class="flexcontrols__list flexcontrols__list--radio">
+		<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="live" id="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]_live" name="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]" checked="checked" data-isdefault="true">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]_live">Live Accounts</label>
+			</div>
+</li>
+<li class="flexcontrols__radiolist-item">
+	<div class="flexcontrols__selector flexcontrols__selector--radio">
+        		<input type="radio" value="demo" id="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]_demo" name="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]">
+	</div>
+	<div class="flexcontrols__label flexcontrols__label--radio ">
+        			<label for="flex[Trades/Leaderboard_tradesLeaderboard][trades/accounttype]_demo">Demo Accounts</label>
+			</div>
+</li>
+
+	</ul>
+</div>
+
+			<p class="darktext">Leaderboard excludes Explorers that are set to private, have equity less than 100, are traded by a commercial user, or are connected to a brokerage account opened after the leaderboard period began.</p>
+		</div>
+	</div>
+</div>
+
+					<div class="overlay__pad "></div>
+				</div>
+				<table class="overlay__controls ">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__error overlay__error--options overlay__button overlay__button--disabled flexOptionsError" data-touchable></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexOptionsSubmit" name="flexSettings" value="Apply Settings" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelOptions" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div>
+			<div class="overlay overlay--filters trades_leaderboard__flexfilters shell flexfilters">
+				<div class="overlay__title">
+					<span class="overlay__title-icon"><svg class="svg svg--misc-funnel" width="10" height="9"><use href="resources/svg/icons.svg?4505d42e#misc-funnel"/></svg></span>Leaderboard Filters
+				</div>
+				<div class="overlay__content">
+                    
+					<div class="overlay__pad "></div>
+				</div>
+				<table class="overlay__controls ">
+					<tfoot>
+						<tr>
+							<td colspan="3" class="overlay__inset-bottom-padding"></td>
+						</tr>
+					</tfoot>
+					<tbody class="overlay__buttons">
+						<tr>
+							<td class="overlay__message overlay__message--invisible">Saving&hellip;</td>
+							<td class="overlay__error overlay__error--filter overlay__button overlay__button--disabled flexFilterError"></td>
+							<td class="overlay__submits flexSubmitButtons">
+								<input type="submit" class="overlay__button overlay__button--submit button flexFilterSubmit" name="flexFilters" value="Apply Filter" data-touchable>
+								<input type="button" class="overlay__button overlay__button--cancel button flexCancelFilters" value="Cancel" data-touchable>
+							</td>
+							<td class="overlay__defaults flexDefaults"></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+			</form>
+            <table class="slidetable__table">
+	<thead>
+		<tr>
+			<th class="trades_leaderboard__header trades_leaderboard__header--rank rank slidetable__header--fixed" colspan="2" ><a class="tooltip__info" data-info="trades_leaderboard_period"></a>Nov Rank/Explorer</th>
+			<th class="trades_leaderboard__header trades_leaderboard__header--return return"><span class="sort sort--desc"><a class="tooltip__info" data-info="trades_leaderboard_return"></a>Nov Return</span></th>
+			<th class="trades_leaderboard__header trades_leaderboard__header--trader trader">Trader</th>
+			<th class="trades_leaderboard__header trades_leaderboard__header--chart chart"><a class="tooltip__info" data-info="trades_leaderboard_chart"></a>Return/Days</th>
+		</tr>
+	</thead>
+	<tbody>
+        <tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#1</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="yolanosv#acct.61">Principal</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">6,004.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="yolanosv" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">yolanosv</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="yolanosv#acct.61-tab.graph-explorer.273724-yaxis.return-xaxis.days-bars.26" data-account-id="273724" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#2</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="olanaija#acct.70">Fxpro NaijaFX</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">1,103.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="olanaija" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar372110_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Olanaija</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="olanaija#acct.70-tab.graph-explorer.266960-yaxis.return-xaxis.days-bars.26" data-account-id="266960" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#3</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="zaratrad#acct.80">Naib ali</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">473.8%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="zaratrad" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Zaratrad</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="zaratrad#acct.80-tab.graph-explorer.275715-yaxis.return-xaxis.days-bars.26" data-account-id="275715" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#4</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="goldenarm#acct.38">Xm demo my ea</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">469.5%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="goldenarm" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">goldenarm</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="goldenarm#acct.38-tab.graph-explorer.279361-yaxis.return-xaxis.days-bars.26" data-account-id="279361" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#5</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mikedatrader#acct.09">Main</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">374.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mikedatrader" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">mikedatrader</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mikedatrader#acct.09-tab.graph-explorer.274407-yaxis.return-xaxis.days-bars.26" data-account-id="274407" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#6</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="slavictrader#acct.78">Vajo.est</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">303.7%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="slavictrader" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2473386_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">SlavicTrader</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="slavictrader#acct.78-tab.graph-explorer.277537-yaxis.return-xaxis.days-bars.26" data-account-id="277537" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#7</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="peppfra#acct.08">GIUSEPPE1</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">271.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="peppfra" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">peppfra</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="peppfra#acct.08-tab.graph-explorer.272985-yaxis.return-xaxis.days-bars.26" data-account-id="272985" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#8</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="maher4x#acct.93">Gold conqueror</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">248.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="maher4x" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Maher4x</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="maher4x#acct.93-tab.graph-explorer.280418-yaxis.return-xaxis.days-bars.26" data-account-id="280418" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#9</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="rehman.akbar#acct.87">Trading Space</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">225.5%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="rehman.akbar" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2731858_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Rehman.Akbar</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="rehman.akbar#acct.87-tab.graph-explorer.280736-yaxis.return-xaxis.days-bars.26" data-account-id="280736" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#10</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="adithyodw#acct.72">TOL LANGIT V10</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">219.2%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="adithyodw" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1027721_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">adithyodw</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="adithyodw#acct.72-tab.graph-explorer.267614-yaxis.return-xaxis.days-bars.26" data-account-id="267614" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#11</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="loloman#acct.88x2">Majid666</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">188.7%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="loloman" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2293106_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">LoLoman</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="loloman#acct.88x2-tab.graph-explorer.279506-yaxis.return-xaxis.days-bars.26" data-account-id="279506" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#12</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="loloman#acct.88">Rot</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">188.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="loloman" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2293106_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">LoLoman</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="loloman#acct.88-tab.graph-explorer.279502-yaxis.return-xaxis.days-bars.26" data-account-id="279502" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#13</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="rajh#acct.58">Gold Fib</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">159.2%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="rajh" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Rajh</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="rajh#acct.58-tab.graph-explorer.280111-yaxis.return-xaxis.days-bars.26" data-account-id="280111" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#14</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="narish#acct.23">AUDCAD (Wattle)</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">153.0%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="narish" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1826413_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">narish</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="narish#acct.23-tab.graph-explorer.275448-yaxis.return-xaxis.days-bars.26" data-account-id="275448" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#15</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="drdanish#acct.23">dr strange</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">136.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="drdanish" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">drdanish</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="drdanish#acct.23-tab.graph-explorer.271748-yaxis.return-xaxis.days-bars.26" data-account-id="271748" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#16</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="lechennn#acct.17">now v back</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">136.3%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="lechennn" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2257377_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">lechennn</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="lechennn#acct.17-tab.graph-explorer.279287-yaxis.return-xaxis.days-bars.26" data-account-id="279287" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#17</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="jacksonlee40#acct.29">Jackson</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">134.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="jacksonlee40" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">JacksonLee40</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="jacksonlee40#acct.29-tab.graph-explorer.280555-yaxis.return-xaxis.days-bars.26" data-account-id="280555" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#18</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="streetclip#acct.19">Streetclip</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">125.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="streetclip" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Streetclip</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="streetclip#acct.19-tab.graph-explorer.279546-yaxis.return-xaxis.days-bars.26" data-account-id="279546" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#19</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="tradernaz74#acct.79">justmarket3679mt5</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">125.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="tradernaz74" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Tradernaz74</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="tradernaz74#acct.79-tab.graph-explorer.265300-yaxis.return-xaxis.days-bars.26" data-account-id="265300" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#20</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="safdar7233#acct.51">Prince</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">124.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="safdar7233" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Safdar7233</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="safdar7233#acct.51-tab.graph-explorer.274053-yaxis.return-xaxis.days-bars.26" data-account-id="274053" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#21</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="chybcik#acct.52">Janu&#347; 25</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">121.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="chybcik" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar475971_5.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">chybcik</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="chybcik#acct.52-tab.graph-explorer.199431-yaxis.return-xaxis.days-bars.26" data-account-id="199431" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#22</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="uzziahc#acct.33">Uzziah Capital</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">115.7%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="uzziahc" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">UzziahC</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="uzziahc#acct.33-tab.graph-explorer.279367-yaxis.return-xaxis.days-bars.26" data-account-id="279367" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#23</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mahasti#acct.41">p</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">112.7%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mahasti" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar323806_56.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">mahasti</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mahasti#acct.41-tab.graph-explorer.271099-yaxis.return-xaxis.days-bars.26" data-account-id="271099" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#24</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mr.forextr#acct.92">Strade</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">100.9%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mr.forextr" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Mr.Forextr</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mr.forextr#acct.92-tab.graph-explorer.280291-yaxis.return-xaxis.days-bars.26" data-account-id="280291" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#25</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="adithyodw#acct.28">TOL LANGIT V10</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">95.9%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="adithyodw" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1027721_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">adithyodw</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="adithyodw#acct.28-tab.graph-explorer.267260-yaxis.return-xaxis.days-bars.26" data-account-id="267260" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#26</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="teddytpid75#acct.93">bhubutrader</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">91.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="teddytpid75" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar322002_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">teddytpid75</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="teddytpid75#acct.93-tab.graph-explorer.267558-yaxis.return-xaxis.days-bars.26" data-account-id="267558" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#27</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="viridis74#acct.49">Viridis</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">90.7%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="viridis74" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2689157_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Viridis74</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="viridis74#acct.49-tab.graph-explorer.279384-yaxis.return-xaxis.days-bars.26" data-account-id="279384" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#28</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="vineshkkd#acct.49">vinesh thrisur</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">86.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="vineshkkd" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2279789_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">vineshkkd</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="vineshkkd#acct.49-tab.graph-explorer.264248-yaxis.return-xaxis.days-bars.26" data-account-id="264248" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#29</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="laszek#acct.38">meh</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">84.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="laszek" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Laszek</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="laszek#acct.38-tab.graph-explorer.194873-yaxis.return-xaxis.days-bars.26" data-account-id="194873" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#30</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="drsat20066#acct.69">moneymaker</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">82.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="drsat20066" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">drsat20066</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="drsat20066#acct.69-tab.graph-explorer.280262-yaxis.return-xaxis.days-bars.26" data-account-id="280262" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#31</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="janek83#acct.42">10 luty 2023 trading</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">82.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="janek83" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">janek83</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="janek83#acct.42-tab.graph-explorer.226398-yaxis.return-xaxis.days-bars.26" data-account-id="226398" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#32</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="leotraders#acct.83">Leo-Traders</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">77.1%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="leotraders" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1774172_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">LeoTraders</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="leotraders#acct.83-tab.graph-explorer.238152-yaxis.return-xaxis.days-bars.26" data-account-id="238152" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#33</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="pipskill#acct.02">Iori</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">75.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="pipskill" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar417052_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">pipskill</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="pipskill#acct.02-tab.graph-explorer.276356-yaxis.return-xaxis.days-bars.26" data-account-id="276356" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#34</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="brosecap#acct.10">Public Record</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">74.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="brosecap" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">brosecap</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="brosecap#acct.10-tab.graph-explorer.276451-yaxis.return-xaxis.days-bars.26" data-account-id="276451" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#35</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="dazzytazz#acct.70">Trend full auto</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">72.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="dazzytazz" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">DazzyTazz</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="dazzytazz#acct.70-tab.graph-explorer.252386-yaxis.return-xaxis.days-bars.26" data-account-id="252386" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#36</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mapi#acct.91">Griding For Living</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">66.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mapi" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar580574_6.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">MaPi</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mapi#acct.91-tab.graph-explorer.252515-yaxis.return-xaxis.days-bars.26" data-account-id="252515" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#37</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="adithyodw#acct.73">TOL LANGIT V10</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">66.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="adithyodw" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1027721_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">adithyodw</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="adithyodw#acct.73-tab.graph-explorer.267613-yaxis.return-xaxis.days-bars.26" data-account-id="267613" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#38</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="risnandar#acct.97">RealMoney</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">64.0%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="risnandar" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar129577_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">risnandar</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="risnandar#acct.97-tab.graph-explorer.248946-yaxis.return-xaxis.days-bars.26" data-account-id="248946" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#39</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="squelch#acct.07">PPP</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">60.6%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="squelch" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar156648_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">squelch</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="squelch#acct.07-tab.graph-explorer.252842-yaxis.return-xaxis.days-bars.26" data-account-id="252842" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#40</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="raaj049#acct.94">Mr Raaj</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">59.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="raaj049" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2721401_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">raaj049</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="raaj049#acct.94-tab.graph-explorer.279437-yaxis.return-xaxis.days-bars.26" data-account-id="279437" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#41</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="sierrafox#acct.99">Breakout Alpha</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">59.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="sierrafox" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">SierraFox</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="sierrafox#acct.99-tab.graph-explorer.280366-yaxis.return-xaxis.days-bars.26" data-account-id="280366" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#42</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="shires-paddl#acct.20">487220</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">56.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="shires-paddl" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">shires-paddl</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="shires-paddl#acct.20-tab.graph-explorer.275672-yaxis.return-xaxis.days-bars.26" data-account-id="275672" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#43</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="adithyodw#acct.63">TOL LANGIT V10</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">53.1%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="adithyodw" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1027721_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">adithyodw</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="adithyodw#acct.63-tab.graph-explorer.244451-yaxis.return-xaxis.days-bars.26" data-account-id="244451" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#44</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="katlego.#acct.92">Stitofxtraders</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">52.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="katlego." title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2433547_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Katlego.</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="katlego.#acct.92-tab.graph-explorer.273457-yaxis.return-xaxis.days-bars.26" data-account-id="273457" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#45</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="janusforex#acct.92">Janus</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">50.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="janusforex" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar549030_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">janusforex</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="janusforex#acct.92-tab.graph-explorer.142880-yaxis.return-xaxis.days-bars.26" data-account-id="142880" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#46</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="hmsarosh#acct.37">BB</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">49.8%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="hmsarosh" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar241152_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">hmsarosh</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="hmsarosh#acct.37-tab.graph-explorer.273322-yaxis.return-xaxis.days-bars.26" data-account-id="273322" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#47</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="kealvin1#acct.12">Kealvin1</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">49.8%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="kealvin1" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Kealvin1</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="kealvin1#acct.12-tab.graph-explorer.253885-yaxis.return-xaxis.days-bars.26" data-account-id="253885" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#48</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="moletron#acct.91">MoletronXM</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">49.2%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="moletron" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar326705_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Moletron</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="moletron#acct.91-tab.graph-explorer.272181-yaxis.return-xaxis.days-bars.26" data-account-id="272181" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#49</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="bigbrainfno#acct.48">Starlight EA</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">48.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="bigbrainfno" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1171110_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Bigbrainfno</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="bigbrainfno#acct.48-tab.graph-explorer.275680-yaxis.return-xaxis.days-bars.26" data-account-id="275680" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#50</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="toom52148#acct.78">next millionaire</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">47.5%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="toom52148" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar928579_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">toom52148</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="toom52148#acct.78-tab.graph-explorer.208226-yaxis.return-xaxis.days-bars.26" data-account-id="208226" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#51</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="kittinut#acct.39">Grid VIII</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">45.3%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="kittinut" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1939919_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">kittinut</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="kittinut#acct.39-tab.graph-explorer.267683-yaxis.return-xaxis.days-bars.26" data-account-id="267683" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#52</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="fxpanama#acct.71">SRT</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">42.8%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="fxpanama" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2179389_21.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">fxpanama</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="fxpanama#acct.71-tab.graph-explorer.275977-yaxis.return-xaxis.days-bars.26" data-account-id="275977" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#53</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="imanmodaresi#acct.57">Iman</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">42.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="imanmodaresi" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar234636_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">imanmodaresi</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="imanmodaresi#acct.57-tab.graph-explorer.278619-yaxis.return-xaxis.days-bars.26" data-account-id="278619" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#54</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="din1#acct.49">din</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">40.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="din1" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2350228_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Din1</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="din1#acct.49-tab.graph-explorer.269900-yaxis.return-xaxis.days-bars.26" data-account-id="269900" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#55</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="amargeddon#acct.98">RELENTLESS</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">40.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="amargeddon" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Amargeddon</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="amargeddon#acct.98-tab.graph-explorer.279095-yaxis.return-xaxis.days-bars.26" data-account-id="279095" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#56</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="hokage-sama#acct.47">Dattebayo</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">39.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="hokage-sama" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar873342_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Hokage-Sama</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="hokage-sama#acct.47-tab.graph-explorer.178643-yaxis.return-xaxis.days-bars.26" data-account-id="178643" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#57</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="saintsurfer#acct.43">Pension Fund/Goldmine</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">39.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="saintsurfer" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar112407_7.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Saintsurfer</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="saintsurfer#acct.43-tab.graph-explorer.274349-yaxis.return-xaxis.days-bars.26" data-account-id="274349" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#58</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="teranchrose#acct.42">Teran FX</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">39.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="teranchrose" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1907502_6.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">TeranChrose</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="teranchrose#acct.42-tab.graph-explorer.272979-yaxis.return-xaxis.days-bars.26" data-account-id="272979" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#59</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="agungwiranta#acct.29">Skyden Capital</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">38.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="agungwiranta" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1173193_5.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">agungwiranta</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="agungwiranta#acct.29-tab.graph-explorer.272638-yaxis.return-xaxis.days-bars.26" data-account-id="272638" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#60</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="handycrash#acct.88">483&#8364; LTAF Empf&#228;nger</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">37.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="handycrash" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">handycrash</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="handycrash#acct.88-tab.graph-explorer.262941-yaxis.return-xaxis.days-bars.26" data-account-id="262941" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#61</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="slowlyslowly#acct.49x2">Catchey Monkey</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">36.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="slowlyslowly" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">slowlyslowly</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="slowlyslowly#acct.49x2-tab.graph-explorer.228572-yaxis.return-xaxis.days-bars.26" data-account-id="228572" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#62</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="xaumonkey#acct.72">XAUMonkey</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">33.5%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="xaumonkey" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2230131_4.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Xaumonkey</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="xaumonkey#acct.72-tab.graph-explorer.268172-yaxis.return-xaxis.days-bars.26" data-account-id="268172" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#63</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="sniperv#acct.33">ICT Test 2.0</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">32.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="sniperv" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2147736_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">SniperV</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="sniperv#acct.33-tab.graph-explorer.278072-yaxis.return-xaxis.days-bars.26" data-account-id="278072" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#64</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="senyo197#acct.20">Senyo197</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">32.3%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="senyo197" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Senyo197</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="senyo197#acct.20-tab.graph-explorer.274254-yaxis.return-xaxis.days-bars.26" data-account-id="274254" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#65</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="surefyre#acct.01">SLD</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">30.8%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="surefyre" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Surefyre</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="surefyre#acct.01-tab.graph-explorer.273049-yaxis.return-xaxis.days-bars.26" data-account-id="273049" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#66</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="adam84#acct.93">Roboforex</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">30.6%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="adam84" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Adam84</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="adam84#acct.93-tab.graph-explorer.279064-yaxis.return-xaxis.days-bars.26" data-account-id="279064" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#67</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="patvee#acct.40">trillionAire.pAt</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">30.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="patvee" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2143482_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">PatVee</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="patvee#acct.40-tab.graph-explorer.274829-yaxis.return-xaxis.days-bars.26" data-account-id="274829" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#68</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="phil_gmt#acct.70">No Hard Stop Losses MT5 EA</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">29.5%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="phil_gmt" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Phil_GMT</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="phil_gmt#acct.70-tab.graph-explorer.255274-yaxis.return-xaxis.days-bars.26" data-account-id="255274" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#69</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="baran.h#acct.48">baran</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">29.3%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="baran.h" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1549094_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">baran.h</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="baran.h#acct.48-tab.graph-explorer.273300-yaxis.return-xaxis.days-bars.26" data-account-id="273300" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#70</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="xaumonkey#acct.97">XAUMonkey USD</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">29.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="xaumonkey" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2230131_4.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Xaumonkey</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="xaumonkey#acct.97-tab.graph-explorer.275330-yaxis.return-xaxis.days-bars.26" data-account-id="275330" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#71</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="vimalalgosys#acct.83">Account 5</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">28.4%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="vimalalgosys" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2413230_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">VimalAlgoSys</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="vimalalgosys#acct.83-tab.graph-explorer.278508-yaxis.return-xaxis.days-bars.26" data-account-id="278508" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#72</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="wiscofx#acct.24">Wiscofx</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">27.2%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="wiscofx" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Wiscofx</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="wiscofx#acct.24-tab.graph-explorer.264945-yaxis.return-xaxis.days-bars.26" data-account-id="264945" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#73</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="ste577#acct.60">ALMA</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">27.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="ste577" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar48310_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">ste577</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="ste577#acct.60-tab.graph-explorer.221436-yaxis.return-xaxis.days-bars.26" data-account-id="221436" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#74</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="ilham0097#acct.72">Ilham0097</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">26.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="ilham0097" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Ilham0097</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="ilham0097#acct.72-tab.graph-explorer.271876-yaxis.return-xaxis.days-bars.26" data-account-id="271876" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#75</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="eurickz#acct.20">No Scalping No Ferrari</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">25.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="eurickz" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Eurickz</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="eurickz#acct.20-tab.graph-explorer.271858-yaxis.return-xaxis.days-bars.26" data-account-id="271858" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#76</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="bearmbull#acct.46">Gold Happy Hedger</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">25.6%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="bearmbull" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar959443_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">BearMBull</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="bearmbull#acct.46-tab.graph-explorer.271938-yaxis.return-xaxis.days-bars.26" data-account-id="271938" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#77</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="navid.am#acct.24">Nameless King</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">25.3%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="navid.am" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2698509_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">Navid.AM</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="navid.am#acct.24-tab.graph-explorer.278700-yaxis.return-xaxis.days-bars.26" data-account-id="278700" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#78</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="zerarki28aya#acct.18">GBP Cent</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">24.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="zerarki28aya" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar1256553_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">zerarki28aya</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="zerarki28aya#acct.18-tab.graph-explorer.276032-yaxis.return-xaxis.days-bars.26" data-account-id="276032" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#79</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="charltonf#acct.79x2">InspiredInvestments2</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">24.9%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="charltonf" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar605023_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">CharltonF</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="charltonf#acct.79x2-tab.graph-explorer.142520-yaxis.return-xaxis.days-bars.26" data-account-id="142520" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#80</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="arrgan#acct.38">AXI SELECT ARRGAN</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">24.8%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="arrgan" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Arrgan</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="arrgan#acct.38-tab.graph-explorer.261998-yaxis.return-xaxis.days-bars.26" data-account-id="261998" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#81</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="amrishdebbar#acct.44">tripura forex</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">24.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="amrishdebbar" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2739739_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">amrishdebbar</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="amrishdebbar#acct.44-tab.graph-explorer.280000-yaxis.return-xaxis.days-bars.26" data-account-id="280000" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#82</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="ophirct36#acct.39">OphirCT36</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">23.6%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="ophirct36" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2630169_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">OphirCT36</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="ophirct36#acct.39-tab.graph-explorer.276592-yaxis.return-xaxis.days-bars.26" data-account-id="276592" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#83</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="krw#acct.54">Micro E-mini Nasdaq-100 futures</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">22.6%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="krw" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Krw</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="krw#acct.54-tab.graph-explorer.270551-yaxis.return-xaxis.days-bars.26" data-account-id="270551" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#84</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mn-ea#acct.89">MN-EA</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">22.1%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mn-ea" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">MN-EA</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mn-ea#acct.89-tab.graph-explorer.269551-yaxis.return-xaxis.days-bars.26" data-account-id="269551" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#85</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="pnutfx503#acct.83">Trading-01</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">21.9%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="pnutfx503" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Pnutfx503</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="pnutfx503#acct.83-tab.graph-explorer.237096-yaxis.return-xaxis.days-bars.26" data-account-id="237096" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#86</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="bibin221#acct.14">Super AI</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">21.8%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="bibin221" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Bibin221</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="bibin221#acct.14-tab.graph-explorer.272527-yaxis.return-xaxis.days-bars.26" data-account-id="272527" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#87</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="onevision20#acct.36">Onevision20</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">21.8%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="onevision20" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar919788_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">onevision20</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="onevision20#acct.36-tab.graph-explorer.252223-yaxis.return-xaxis.days-bars.26" data-account-id="252223" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#88</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="successwils#acct.93">sandaer</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">20.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="successwils" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Successwils</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="successwils#acct.93-tab.graph-explorer.258857-yaxis.return-xaxis.days-bars.26" data-account-id="258857" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#89</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="mandadapu#acct.04">CFD Forex</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">20.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="mandadapu" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2384630_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">mandadapu</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="mandadapu#acct.04-tab.graph-explorer.268757-yaxis.return-xaxis.days-bars.26" data-account-id="268757" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#90</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="fxpanama#acct.76">GLE</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">19.1%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="fxpanama" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2179389_21.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">fxpanama</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="fxpanama#acct.76-tab.graph-explorer.275978-yaxis.return-xaxis.days-bars.26" data-account-id="275978" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#91</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="peymanassar#acct.48">MoPey</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">19.0%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="peymanassar" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar817351_3.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">peymanassar</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="peymanassar#acct.48-tab.graph-explorer.253366-yaxis.return-xaxis.days-bars.26" data-account-id="253366" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#92</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="troyster#acct.12">pastywhiteguy5.0</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">19.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="troyster" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar198307_5.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">troyster</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="troyster#acct.12-tab.graph-explorer.278905-yaxis.return-xaxis.days-bars.26" data-account-id="278905" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#93</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="dnt2099#acct.94">Till 2099</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">18.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="dnt2099" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2163170_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">DNT2099</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="dnt2099#acct.94-tab.graph-explorer.260709-yaxis.return-xaxis.days-bars.26" data-account-id="260709" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#94</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="asim0027#acct.73">Aura Trader</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">18.5%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="asim0027" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">Asim0027</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="asim0027#acct.73-tab.graph-explorer.278108-yaxis.return-xaxis.days-bars.26" data-account-id="278108" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#95</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="saeedmzf#acct.47">Saeed Trading</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">18.4%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="saeedmzf" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">SaeedMZF</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="saeedmzf#acct.47-tab.graph-explorer.258810-yaxis.return-xaxis.days-bars.26" data-account-id="258810" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#96</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="akashgupta00#acct.79">Sky trades</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">18.2%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="akashgupta00" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2530623_1.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">akashgupta00</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="akashgupta00#acct.79-tab.graph-explorer.278157-yaxis.return-xaxis.days-bars.26" data-account-id="278157" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#97</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="sierrafox#acct.20">Stock Pilot</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">16.0%</span><span class="trades_leaderboard__mtm mtm">MTM</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="sierrafox" title="" class=""><span class="usernamedisplay__avatar avatar usernamedisplay__avatar--noavatar noavatar"></span>&nbsp;<span class="usernamedisplay__username username">SierraFox</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="sierrafox#acct.20-tab.graph-explorer.280364-yaxis.return-xaxis.days-bars.26" data-account-id="280364" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#98</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="peervf7#acct.66">FTMO $10k Account 1. Eval phase</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">15.9%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="peervf7" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar2711206_4.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">peervf7</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="peervf7#acct.66-tab.graph-explorer.279061-yaxis.return-xaxis.days-bars.26" data-account-id="279061" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+<tr class="trades_leaderboard__row ">
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--rank rank slidetable__cell--fixed"><strong><span>#99</span></strong></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--explorer explorer slidetable__cell--fixed "><a href="milonario#acct.68">daniel david</a></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--return return"><div><span class="better">15.7%</span></div></td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--trader trader">
+        <div class="usernamedisplay small     "><a href="milonario" title="" class=""><span class="usernamedisplay__avatar avatar"><img alt="" loading="lazy" src="https://assets.faireconomy.media/nfs/customavatars/thumbs/small/avatar681870_2.gif" height="16" width="16"></span>&nbsp;<span class="usernamedisplay__username username">milonario</span></a></div>
+	</td>
+	<td class="trades_leaderboard__cell trades_leaderboard__cell--chart chart">
+		<a title="Go to Interactive Graph" class="loading " href="milonario#acct.68-tab.graph-explorer.242084-yaxis.return-xaxis.days-bars.26" data-account-id="242084" data-period="ThisMonth" data-touchable>
+			<canvas width="68" height="31" style="width: 68px; height: 31px;"></canvas>
+		</a>
+	</td>
+</tr>
+
+	</tbody>
+</table>
+
+
+                        	<div class="foot">
+		<ul>
+            				<li class="more">
+                    						<span class="maximum darktext">Maximum Allowed</span>
+									</li>
+			            		</ul>
+	</div>
+
+		</div>
+]]></flex>

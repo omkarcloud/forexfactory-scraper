@@ -1,0 +1,11 @@
+services:
+  forexfactory-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: ForexFactory answers your own connection, so no proxy is needed.
+      # Leave this unset to go out from your own connection.
+      # - FOREXFACTORY_PROXY=http://user:pass@host:port
